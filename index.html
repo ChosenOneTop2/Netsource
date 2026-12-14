@@ -3,345 +3,867 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Netsource — Fibre & Networking Solutions</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Netsource — IT infrastructure, fibre & connectivity · Lagos</title>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <meta
+      name="description"
+      content="Netsource International Limited designs, installs and supports structured cabling, fibre, wireless, CCTV and audio-visual systems for banks, telcos and campuses across Nigeria."
+    />
+    <meta name="theme-color" content="#1b342a" />
+    <link rel="canonical" href="https://netsource-intl.netlify.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Netsource International Limited" />
+    <meta property="og:title" content="Netsource — IT infrastructure, fibre & connectivity" />
+    <meta
+      property="og:description"
+      content="Structured cabling, fibre, wireless, security and project management — designed, installed and supported by one team in Lagos."
+    />
+    <meta property="og:url" content="https://netsource-intl.netlify.app/" />
+    <meta property="og:image" content="https://netsource-intl.netlify.app/images/hero-city.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Manrope:wght@300..700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=20261215b" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Netsource International Limited",
+        "url": "https://netsource-intl.netlify.app/",
+        "description": "IT infrastructure, connectivity and project management company in Lagos, Nigeria.",
+        "telephone": "+2348138925051",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "48 Obafolabi Street, Ojodu",
+          "addressLocality": "Lagos",
+          "addressCountry": "NG"
+        },
+        "identifier": "RC 446269"
+      }
+    </script>
   </head>
   <body>
-    <header class="header">
-      <div class="brand">
-        <img src="netsource logo.jpg" alt="Netsource Logo" class="logo-img" />
-        <div class="logo-text">Netsource</div>
-      </div>
-      <nav class="nav-center">
-        <a href="#home" class="active">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#team">Our Team</a>
-      </nav>
-      <div class="nav-end">
-        <button class="btn-contact" onclick="scrollToSection('contact')">
-          Contact Us
-        </button>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header" id="siteHeader">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="Netsource International Limited — home">
+          <img
+            class="brand-mark"
+            src="images/logo.png"
+            alt=""
+            width="560"
+            height="527"
+          />
+          <span class="brand-type">
+            <span class="brand-name">Netsource</span>
+            <span class="brand-sub">International Ltd</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#solutions">Solutions</a>
+          <a href="#work">Track record</a>
+          <a href="#team">Team</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="header-line" href="tel:+2348138925051">+234 813 892 5051</a>
+          <a class="btn btn--solid btn--small header-cta" href="#contact">
+            <span>Start a project</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+          <button
+            class="menu-btn"
+            id="menuBtn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navDrawer"
+            aria-label="Open menu"
+          >
+            <span></span><span></span>
+          </button>
+        </div>
       </div>
     </header>
 
-    <section id="home" class="hero">
-      <div class="hero-overlay">
-        <div class="hero-text">
-          <h1>Welcome to Netsource</h1>
-          <h2>Building Reliable IT Infrastructure & Connectivity</h2>
-          <p>
-            Netsource delivers end-to-end IT solutions designed to keep your
-            business<br />
-            connected, secure, and efficient.
-          </p>
-        </div>
+    <div class="nav-drawer" id="navDrawer" hidden>
+      <nav class="drawer-nav" aria-label="Mobile">
+        <a href="#solutions"><span>01</span> Solutions</a>
+        <a href="#work"><span>02</span> Track record</a>
+        <a href="#team"><span>03</span> Team</a>
+        <a href="#mission"><span>04</span> Mission</a>
+        <a href="#contact"><span>05</span> Contact</a>
+      </nav>
+      <div class="drawer-foot">
+        <a href="tel:+2348138925051">+234 813 892 5051</a>
+        <p>48 Obafolabi Street, Ojodu, Lagos</p>
       </div>
-    </section>
+    </div>
 
-    <section id="about" class="about-section">
-      <div class="about-container">
-        <h2>ABOUT US</h2>
-        <p>
-          With the revolution in Information Technology (IT), choosing the right
-          infrastructure and technology can determine the future success of your
-          business – deciding on the right IT solutions can magnify anything
-          that is good for your business. On the contrary, deciding on the wrong
-          solution can be deadly and may affect the growth of your business.
-        </p>
-        <p>
-          Netsource International Limited exists to work with you to attain that
-          success that was the bane for your business existence – that way, you
-          avoid dangerous business pitfalls. For us to achieve the business
-          goals, we will listen and assess your requirement and craft solutions
-          that are tailored to your need.
-        </p>
-        <p>
-          Netsource is an IT company with primary focus on building IT
-          Infrastructure / Connectivity and Project Management. Our key
-          solutions are:
-        </p>
-
-        <ul class="solutions-list">
-          <li><span>Structured Cabling System</span></li>
-          <li>
-            <span>Wireless</span> – Wireless LAN, Wi-Fi, Point to
-            Point/Multipoint Wireless communication
-          </li>
-          <li>
-            <span>Fibre Optics Solutions</span> – Backhaul, FTTH & Passive Fiber
-            LAN
-          </li>
-          <li><span>CCTV</span> – Closed Circuit TV / Video Surveillance</li>
-          <li>
-            <span>Audio Visual</span> – Meeting Room Booking System and
-            Presentation Tools
-          </li>
-          <li><span>Bid / Contract / Project Management</span></li>
-          <li><span>Training</span></li>
-        </ul>
-
-        <p>
-          Our experience has been gained in varied sectors of the economy which
-          includes
-          <span class="highlight"
-            >Financial, Oil & Gas, Manufacturing, and IT</span
-          >. This mix of experienced resources delivers exceptional value to our
-          customers.
-        </p>
-      </div>
-
-      <div class="section-divider"></div>
-    </section>
-
-    <section id="references" class="references-section">
-      <div class="references-container">
-        <h2>REFERENCES</h2>
-
-        <div class="reference-item">
-          <h3>✓ GE Campus IT Network Infrastructure Fit-Out</h3>
-          <ul>
-            <li>7 Floors Office Campus Fit-Out across multiple solutions</li>
-            <li>Over 800 Data & Voice Cabling Outlets Installed</li>
-            <li>FM200 for Server Room and 3x Communications Room</li>
-            <li>
-              Complete Data Center Fit-out: Raised Floor, Powering, Electrical
-            </li>
-            <li>
-              Electrical Services: UPS Power Distribution, Light Fittings, Power
-              Sockets, Switches, Blinds & Access Control
-            </li>
-            <li>
-              60kva Galaxy 5000, 3 Phase Input - UPS Systems with 10min Back-up
-              at Full Load
-            </li>
-            <li>
-              Integrated Audio Visual & Advanced Meeting Room Presentation
-              Systems
-            </li>
-          </ul>
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="images/hero-city.jpg"
+            alt=""
+            width="1280"
+            height="853"
+            fetchpriority="high"
+          />
+          <svg class="hero-arcs" viewBox="0 0 620 620" fill="none" aria-hidden="true">
+            <g stroke="currentColor" stroke-width="1">
+              <circle cx="600" cy="600" r="120" />
+              <circle cx="600" cy="600" r="200" />
+              <circle cx="600" cy="600" r="280" />
+              <circle cx="600" cy="600" r="360" />
+              <circle cx="600" cy="600" r="440" />
+            </g>
+            <g fill="currentColor">
+              <circle cx="600" cy="600" r="4.5" />
+              <circle cx="424" cy="424" r="3" />
+              <circle cx="318" cy="318" r="2.5" />
+            </g>
+          </svg>
         </div>
 
-        <div class="reference-item">
-          <h3>✓ Airtel MSC & DC Audit</h3>
-          <p>
-            3-month project covering Abuja, Lagos, PH Regions and Congo: 4 Large
-            Data Centres, 2 Medium Sites, 10 Small DCs, and 49 Containers.
-          </p>
-          <ul>
-            <li>General Equipment</li>
-            <li>DG System</li>
-            <li>UPS System</li>
-            <li>Battery Banks</li>
-            <li>DC Rectifier Power Plant</li>
-            <li>Earthing & Surge Protection</li>
-            <li>Power Quality & Variations</li>
-            <li>Building Management System (BMS)</li>
-            <li>Cooling System</li>
-          </ul>
-        </div>
-
-        <div class="reference-item">
-          <h3>✓ Airtel Nigeria</h3>
-          <p>
-            Fortinet Antispam Security Solution providing outbound spam
-            protection, IP blacklisting protection, and malicious data scanning.
-          </p>
-        </div>
-
-        <div class="reference-item">
-          <h3>✓ African Reinsurance</h3>
-          <p>
-            Fortinet Security Solution for Lagos HQ and regional offices (Cairo,
-            Nairobi, Abidjan, Mauritius, SA & Morocco, and BDC in Casablanca).
-            Includes installations, professional services & support.
-          </p>
-        </div>
-
-        <div class="reference-item">
-          <h3>✓ FBN (First Bank of Nigeria)</h3>
-          <p>
-            Portnox Network Access Control (NAC) Solution implemented in
-            <span class="highlight">660 branches</span> with about
-            <span class="highlight">40,000 endpoints</span> including desktops,
-            servers, printers, switches, routers, and mainframes.
-          </p>
-        </div>
-
-        <div class="reference-item">
-          <h3>✓ MTN Nigeria</h3>
-          <ul>
-            <li>
-              F5 Loadbalancer with Application Security Solution (July 2015)
-            </li>
-            <li>
-              Network Security Audit (Penetration Test Project, April 2017)
-            </li>
-            <li>FIREMON Secure Firewall Management (June 2017)</li>
-            <li>
-              F5 Viprion Upgrade & Application Security Manager (ASM, July 2017)
-            </li>
-            <li>Juniper Ultra High-Capacity Firewall (April 2017)</li>
-          </ul>
-        </div>
-
-        <div class="reference-item">
-          <h3>✓ MTN Cameroun</h3>
-          <p>
-            FIREMON (Secure Firewall Management Solution). Provides staged
-            change management across the network, risk identification, and full
-            change tracking (Feb 2017).
-          </p>
-        </div>
-      </div>
-
-      <div class="section-divider"></div>
-    </section>
-
-    <section id="team" class="team-section">
-      <div class="team-container">
-        <h2>OUR TEAM</h2>
-        <div class="team-grid">
-          <div class="team-card">
-            <img src="chris.jpg" alt="Chris Domingo" class="team-img" />
-            <h3>Chris Domingo</h3>
-            <p>Managing Director</p>
+        <div class="wrap hero-inner">
+          <div class="hero-top">
+            <p class="eyebrow eyebrow--light">
+              <span class="pulse" aria-hidden="true"></span>
+              Netsource International · Lagos, Nigeria
+            </p>
+            <p class="hero-coord">06.5244° N &nbsp; 03.3792° E</p>
           </div>
-          <div class="team-card">
-            <img src="alika.jpg" alt="Alika Hilary Chukwuka" class="team-img" />
-            <h3>Alika Hilary Chukwuka</h3>
-            <p>Head of Sales</p>
-          </div>
-          <div class="team-card">
-            <img src="cyril.jpg" alt="Cyril Victor Okolo" class="team-img" />
-            <h3>Cyril Victor Okolo</h3>
-            <p>Project Manager</p>
-          </div>
-        </div>
-      </div>
 
-      <div class="section-divider"></div>
-    </section>
+          <h1 class="hero-title">
+            We build the networks<br />
+            your business <em>stands on.</em>
+          </h1>
 
-    <section id="mission" class="mission-section">
-      <div class="mission-container">
-        <h2>OUR MISSION</h2>
-        <p>
-          At Netsource, we are dedicated to delivering reliable, high-quality
-          ICT solutions that empower businesses to stay connected, secure, and
-          future-ready. Our mission is simple: achieve customer satisfaction
-          through innovation, excellence, and cost-effective technology.
-        </p>
-        <p>
-          We believe in moving fast, staying dynamic, and delivering bold
-          solutions that drive real value for our clients. Guided by trust,
-          teamwork, and professionalism, we continue to grow while setting
-          higher standards in IT infrastructure and corporate technology
-          services.
-        </p>
-        <p>
-          As a socially responsible company, we are committed to our people, our
-          community, and the environment. From fostering diversity and safe
-          workplaces, to supporting local initiatives and promoting sustainable
-          practices, Netsource strives to make a lasting positive impact.
-        </p>
-      </div>
-
-      <div class="section-divider"></div>
-    </section>
-
-    <section id="clients" class="clients-section">
-      <div class="clients-container">
-        <h2>SOME MAJOR CLIENTS & OEM RELATIONSHIPS</h2>
-        <div class="clients-grid">
-          <img src="Logo img/cisco.jpg" alt="Cisco" />
-          <img src="Logo img/dangote.jpg" alt="Dangote" />
-          <img src="Logo img/corning.jpg" alt="Corning" />
-          <img src="Logo img/defense.jpg" alt="Defence" />
-          <img src="Logo img/fdc.png" alt="FDC" />
-          <img src="Logo img/gq.jpg" alt="GQ" />
-          <img src="Logo img/ipnx.jpg" alt="IPNX" />
-          <img src="Logo img/intel.png" alt="Intel" />
-          <img src="Logo img/roe.jpg" alt="ROE" />
-          <img src="Logo img/swift.jpg" alt="Swift" />
-          <img src="Logo img/systemax.jpg" alt="Systemax" />
-          <img src="Logo img/treten.png" alt="Treten" />
-          <img src="Logo img/xcg.jpg" alt="XCG" />
-          <img src="Logo img/huawei.jpg" alt="Huawei" />
-          <img src="Logo img/tiger.jpg" alt="Tiger" />
-        </div>
-      </div>
-
-      <div class="section-divider"></div>
-    </section>
-
-    <section id="contact" class="contact-section">
-      <div class="contact-container">
-        <h2>Contact Us</h2>
-        <form
-          action="mailto:Odumenyah@gmail.com"
-          method="post"
-          enctype="text/plain"
-          class="contact-form"
-        >
-          <div class="form-row">
-            <div class="form-group">
-              <label for="firstname">First Name</label>
-              <input type="text" id="firstname" name="firstname" required />
-            </div>
-            <div class="form-group">
-              <label for="lastname">Last Name</label>
-              <input type="text" id="lastname" name="lastname" required />
+          <div class="hero-foot">
+            <p class="hero-lede">
+              Structured cabling, fibre, wireless and security — designed,
+              installed and supported by one accountable team.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn--gold" href="#work">
+                <span>See the track record</span>
+                <span class="btn-arrow" aria-hidden="true">↘</span>
+              </a>
+              <a class="btn btn--ghost" href="#contact">Talk to us</a>
             </div>
           </div>
-          <div class="form-group full-width">
-            <label for="email">Email Address</label>
-            <input type="email" id="email" name="email" required />
-          </div>
-          <div class="form-group full-width">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-          </div>
-          <div class="form-button">
-            <button type="submit" class="btn-submit">Contact Us</button>
-          </div>
-        </form>
-      </div>
-    </section>
 
-    <footer class="footer">
-      <div class="footer-container">
-        <div class="footer-col">
-          <div class="brand">
-            <img
-              src="netsource logo.jpg"
-              alt="Netsource Logo"
-              class="footer-logo"
-            />
-            <div class="footer-logo-text">Netsource</div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>800<span>+</span></strong>
+              <p>Data &amp; voice outlets<br />GE campus, Lagos</p>
+            </div>
+            <div class="hero-stat">
+              <strong>660</strong>
+              <p>Bank branches<br />on Portnox NAC</p>
+            </div>
+            <div class="hero-stat">
+              <strong>40,000</strong>
+              <p>Endpoints under<br />access control</p>
+            </div>
+            <div class="hero-stat">
+              <strong>7</strong>
+              <p>Floors fitted out<br />in one campus</p>
+            </div>
           </div>
-          <p class="footer-tagline">Fibre & Networking Solutions</p>
         </div>
+      </section>
 
-        <div class="footer-col">
-          <h3>CORPORATE OFFICE</h3>
-          <p>48 Obafolabii Street,<br />Ojodu, Lagos.</p>
-          <p>
-            Telephone: +234 813 892 5051,<br />
-            +234 817 870 1918, +234 806 420 0757
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>Structured cabling</span><span>Fibre optics</span><span>Wireless</span
+          ><span>CCTV &amp; surveillance</span><span>Audio visual</span
+          ><span>Project management</span><span>Training</span>
+          <span>Structured cabling</span><span>Fibre optics</span><span>Wireless</span
+          ><span>CCTV &amp; surveillance</span><span>Audio visual</span
+          ><span>Project management</span><span>Training</span>
+        </div>
+      </div>
+
+      <section class="section about" id="about">
+        <div class="wrap about-grid">
+          <div class="section-rail reveal">
+            <p class="section-label"><span>01</span> About</p>
+            <p class="rail-note">RC 446269<br />TIN 0459380-001</p>
+          </div>
+
+          <div class="about-main">
+            <h2 class="section-title reveal">
+              An infrastructure partner,<br /><em>not a vendor.</em>
+            </h2>
+
+            <div class="about-cols">
+              <p class="about-lead reveal">
+                The right infrastructure compounds. The wrong one is expensive to
+                live with. We help you choose well — then build it properly.
+              </p>
+              <div class="about-body reveal">
+                <p>
+                  Netsource International Limited works alongside your team to
+                  understand the requirement, assess the site and craft a solution
+                  that fits the way your business actually runs.
+                </p>
+                <p>
+                  Our focus is IT infrastructure, connectivity and project
+                  management. That experience spans financial services, oil and
+                  gas, manufacturing and technology — a mix of disciplines that
+                  keeps our thinking practical.
+                </p>
+              </div>
+            </div>
+
+            <div class="sectors reveal">
+              <p class="sectors-label">Sectors we know</p>
+              <ul>
+                <li>Financial services</li>
+                <li>Oil &amp; gas</li>
+                <li>Manufacturing</li>
+                <li>Technology</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section solutions" id="solutions">
+        <div class="wrap">
+          <header class="section-head">
+            <div class="reveal">
+              <p class="section-label"><span>02</span> Solutions</p>
+              <h2 class="section-title">
+                Seven disciplines.<br /><em>One accountable team.</em>
+              </h2>
+            </div>
+            <p class="section-note reveal">
+              From the cable in the ceiling to the screen in the boardroom — one
+              team owns the design, the install and the handover.
+            </p>
+          </header>
+
+          <ol class="solution-list">
+            <li class="solution reveal">
+              <span class="solution-num">01</span>
+              <h3>Structured cabling</h3>
+              <p>
+                Copper and fibre backbone for offices, campuses and data floors —
+                designed, installed and tested to standard.
+              </p>
+              <span class="solution-tags">Data &amp; voice · Certification · Containment</span>
+            </li>
+            <li class="solution reveal">
+              <span class="solution-num">02</span>
+              <h3>Wireless</h3>
+              <p>
+                Wireless LAN, Wi-Fi and point-to-point or multipoint links that
+                hold up across large sites and long distances.
+              </p>
+              <span class="solution-tags">LAN · Point-to-point · Multipoint</span>
+            </li>
+            <li class="solution reveal">
+              <span class="solution-num">03</span>
+              <h3>Fibre optics</h3>
+              <p>
+                Backhaul, FTTH and passive fibre LAN — planned for the capacity
+                you will need, not just the capacity you need today.
+              </p>
+              <span class="solution-tags">Backhaul · FTTH · Passive LAN</span>
+            </li>
+            <li class="solution reveal">
+              <span class="solution-num">04</span>
+              <h3>CCTV &amp; surveillance</h3>
+              <p>
+                Closed-circuit television and video surveillance, scoped to the
+                site and handed over with a clear operating picture.
+              </p>
+              <span class="solution-tags">CCTV · Video surveillance · Retention</span>
+            </li>
+            <li class="solution reveal">
+              <span class="solution-num">05</span>
+              <h3>Audio visual</h3>
+              <p>
+                Meeting room booking systems and presentation tools that make the
+                room work before the meeting starts.
+              </p>
+              <span class="solution-tags">Meeting rooms · Presentation · Control</span>
+            </li>
+            <li class="solution reveal">
+              <span class="solution-num">06</span>
+              <h3>Bid, contract &amp; project management</h3>
+              <p>
+                Tender support, vendor coordination and delivery oversight for
+                projects with more than one moving part.
+              </p>
+              <span class="solution-tags">Tenders · Contracts · Delivery</span>
+            </li>
+            <li class="solution reveal">
+              <span class="solution-num">07</span>
+              <h3>Training</h3>
+              <p>
+                Knowledge transfer for the people who will operate and maintain
+                the system long after the crew has left site.
+              </p>
+              <span class="solution-tags">Handover · Operations · Maintenance</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section work" id="work">
+        <div class="wrap">
+          <header class="section-head section-head--light">
+            <div class="reveal">
+              <p class="section-label section-label--light"><span>03</span> Track record</p>
+              <h2 class="section-title">
+                Work that stayed<br /><em>switched on.</em>
+              </h2>
+            </div>
+            <p class="section-note reveal">
+              Selected engagements across banking, telecoms, insurance and
+              industry. Open any entry for the full scope.
+            </p>
+          </header>
+
+          <div class="case-list">
+            <article class="case is-open">
+              <h3>
+                <button
+                  class="case-trigger"
+                  type="button"
+                  aria-expanded="true"
+                  aria-controls="case-1"
+                  id="case-1-btn"
+                >
+                  <span class="case-num">01</span>
+                  <span class="case-name"
+                    ><span class="case-client">GE</span> Campus IT network
+                    fit-out</span
+                  >
+                  <span class="case-meta">Lagos · 7 floors</span>
+                  <span class="case-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="case-panel" id="case-1" role="region" aria-labelledby="case-1-btn">
+                <div class="case-body">
+                  <p class="case-copy">
+                    A full seven-floor campus fit-out covering cabling, data
+                    centre, power and presentation — delivered as one coordinated
+                    programme.
+                  </p>
+                  <ul class="case-scope">
+                    <li>Over 800 data and voice cabling outlets installed</li>
+                    <li>FM200 suppression for the server room and three communications rooms</li>
+                    <li>Data centre fit-out: raised floor, powering and electrical</li>
+                    <li>UPS distribution, light fittings, sockets, switches, blinds and access control</li>
+                    <li>60kVA Galaxy 5000 three-phase UPS with ten-minute backup at full load</li>
+                    <li>Integrated audio-visual and advanced meeting room presentation</li>
+                  </ul>
+                  <div class="case-metrics">
+                    <span>7 floors</span>
+                    <span>800+ outlets</span>
+                    <span>60kVA UPS</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="case">
+              <h3>
+                <button
+                  class="case-trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="case-2"
+                  id="case-2-btn"
+                >
+                  <span class="case-num">02</span>
+                  <span class="case-name"
+                    ><span class="case-client">Airtel</span> MSC &amp; data centre
+                    audit</span
+                  >
+                  <span class="case-meta">Abuja · Lagos · PH · Congo</span>
+                  <span class="case-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="case-panel" id="case-2" role="region" aria-labelledby="case-2-btn">
+                <div class="case-body">
+                  <p class="case-copy">
+                    A three-month audit of mission-critical facilities across four
+                    regions — four large data centres, two medium sites, ten small
+                    data centres and forty-nine containers.
+                  </p>
+                  <ul class="case-scope">
+                    <li>General equipment and diesel generation systems</li>
+                    <li>UPS systems and battery banks</li>
+                    <li>DC rectifier power plants</li>
+                    <li>Earthing, surge protection and power quality</li>
+                    <li>Building management and cooling systems</li>
+                  </ul>
+                  <div class="case-metrics">
+                    <span>4 large DCs</span>
+                    <span>49 containers</span>
+                    <span>3 months</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="case">
+              <h3>
+                <button
+                  class="case-trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="case-3"
+                  id="case-3-btn"
+                >
+                  <span class="case-num">03</span>
+                  <span class="case-name"><span class="case-client">Airtel</span> Nigeria — Fortinet antispam</span>
+                  <span class="case-meta">Email security</span>
+                  <span class="case-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="case-panel" id="case-3" role="region" aria-labelledby="case-3-btn">
+                <div class="case-body">
+                  <p class="case-copy">
+                    Fortinet antispam security for a national mobile operator,
+                    protecting the mail estate at the edge.
+                  </p>
+                  <ul class="case-scope">
+                    <li>Outbound spam protection</li>
+                    <li>IP blacklisting protection</li>
+                    <li>Malicious data scanning</li>
+                  </ul>
+                  <div class="case-metrics">
+                    <span>Fortinet</span>
+                    <span>National scale</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="case">
+              <h3>
+                <button
+                  class="case-trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="case-4"
+                  id="case-4-btn"
+                >
+                  <span class="case-num">04</span>
+                  <span class="case-name"
+                    ><span class="case-client">African Reinsurance</span> — Fortinet
+                    security roll-out</span
+                  >
+                  <span class="case-meta">Lagos HQ · regional offices</span>
+                  <span class="case-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="case-panel" id="case-4" role="region" aria-labelledby="case-4-btn">
+                <div class="case-body">
+                  <p class="case-copy">
+                    A Fortinet security solution spanning the Lagos headquarters and
+                    regional offices in Cairo, Nairobi, Abidjan, Mauritius, South
+                    Africa and Morocco, plus the BDC in Casablanca.
+                  </p>
+                  <ul class="case-scope">
+                    <li>Regional installation programme</li>
+                    <li>Professional services</li>
+                    <li>Ongoing support</li>
+                  </ul>
+                  <div class="case-metrics">
+                    <span>7 locations</span>
+                    <span>One standard</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="case">
+              <h3>
+                <button
+                  class="case-trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="case-5"
+                  id="case-5-btn"
+                >
+                  <span class="case-num">05</span>
+                  <span class="case-name"
+                    ><span class="case-client">First Bank</span> — Portnox network
+                    access control</span
+                  >
+                  <span class="case-meta">660 branches</span>
+                  <span class="case-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="case-panel" id="case-5" role="region" aria-labelledby="case-5-btn">
+                <div class="case-body">
+                  <p class="case-copy">
+                    Portnox Network Access Control implemented across the bank's
+                    national branch network — one policy, every endpoint.
+                  </p>
+                  <ul class="case-scope">
+                    <li>660 branches covered</li>
+                    <li>About 40,000 endpoints: desktops, servers, printers, switches, routers and mainframes</li>
+                    <li>Centralised visibility and access enforcement</li>
+                  </ul>
+                  <div class="case-metrics">
+                    <span>660 branches</span>
+                    <span>40,000 endpoints</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="case">
+              <h3>
+                <button
+                  class="case-trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="case-6"
+                  id="case-6-btn"
+                >
+                  <span class="case-num">06</span>
+                  <span class="case-name"
+                    ><span class="case-client">MTN Nigeria</span> — security &amp;
+                    application delivery</span
+                  >
+                  <span class="case-meta">2015 – 2017</span>
+                  <span class="case-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="case-panel" id="case-6" role="region" aria-labelledby="case-6-btn">
+                <div class="case-body">
+                  <p class="case-copy">
+                    A multi-year programme across application delivery, firewall
+                    management and penetration testing for Nigeria's largest mobile
+                    network.
+                  </p>
+                  <ul class="case-scope">
+                    <li>F5 load balancer with application security, July 2015</li>
+                    <li>Network security audit and penetration test, April 2017</li>
+                    <li>FireMon secure firewall management, June 2017</li>
+                    <li>F5 Viprion upgrade and application security manager, July 2017</li>
+                    <li>Juniper ultra high-capacity firewall, April 2017</li>
+                  </ul>
+                  <div class="case-metrics">
+                    <span>F5</span>
+                    <span>FireMon</span>
+                    <span>Juniper</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="case">
+              <h3>
+                <button
+                  class="case-trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="case-7"
+                  id="case-7-btn"
+                >
+                  <span class="case-num">07</span>
+                  <span class="case-name"
+                    ><span class="case-client">MTN Cameroun</span> — FireMon</span
+                  >
+                  <span class="case-meta">February 2017</span>
+                  <span class="case-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="case-panel" id="case-7" role="region" aria-labelledby="case-7-btn">
+                <div class="case-body">
+                  <p class="case-copy">
+                    Secure firewall management for MTN Cameroun, giving the team
+                    staged change control across the network.
+                  </p>
+                  <ul class="case-scope">
+                    <li>Staged change management</li>
+                    <li>Risk identification</li>
+                    <li>Full change tracking</li>
+                  </ul>
+                  <div class="case-metrics">
+                    <span>FireMon</span>
+                    <span>Change control</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section team" id="team">
+        <div class="wrap">
+          <header class="section-head">
+            <div class="reveal">
+              <p class="section-label"><span>04</span> Team</p>
+              <h2 class="section-title">The people<br /><em>accountable.</em></h2>
+            </div>
+            <p class="section-note reveal">
+              Small enough to stay close to every project. Experienced enough to
+              run the big ones.
+            </p>
+          </header>
+
+          <div class="team-grid">
+            <article class="member reveal">
+              <div class="member-photo">
+                <img
+                  src="images/chris.jpg"
+                  alt="Chris Domingo"
+                  width="880"
+                  height="880"
+                  loading="lazy"
+                />
+              </div>
+              <div class="member-info">
+                <span class="member-num">01</span>
+                <h3>Chris Domingo</h3>
+                <p>Managing Director</p>
+              </div>
+            </article>
+            <article class="member reveal">
+              <div class="member-photo">
+                <img
+                  src="images/alika.jpg"
+                  alt="Alika Hilary Chukwuka"
+                  width="880"
+                  height="880"
+                  loading="lazy"
+                />
+              </div>
+              <div class="member-info">
+                <span class="member-num">02</span>
+                <h3>Alika Hilary Chukwuka</h3>
+                <p>Head of Sales</p>
+              </div>
+            </article>
+            <article class="member reveal">
+              <div class="member-photo">
+                <img
+                  src="images/cyril.jpg"
+                  alt="Cyril Victor Okolo"
+                  width="880"
+                  height="880"
+                  loading="lazy"
+                />
+              </div>
+              <div class="member-info">
+                <span class="member-num">03</span>
+                <h3>Cyril Victor Okolo</h3>
+                <p>Project Manager</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section mission" id="mission">
+        <div class="wrap mission-inner">
+          <p class="section-label reveal"><span>05</span> Mission</p>
+
+          <p class="mission-statement reveal">
+            Reliable, high-quality ICT that keeps businesses connected, secure and
+            <em>ready for what comes next.</em>
           </p>
+
+          <div class="mission-cols">
+            <p class="reveal">
+              We measure the work by customer satisfaction — achieved through
+              innovation, excellence and cost-effective technology, not through
+              change orders.
+            </p>
+            <p class="reveal">
+              As a socially responsible company we are committed to our people, our
+              community and the environment: diversity, safe workplaces, local
+              initiatives and sustainable practice.
+            </p>
+          </div>
+
+          <ul class="values">
+            <li class="reveal">
+              <span class="value-num">01</span>
+              <strong>Trust</strong>
+              <p>Relationships that outlast the project.</p>
+            </li>
+            <li class="reveal">
+              <span class="value-num">02</span>
+              <strong>Teamwork</strong>
+              <p>One team across client, vendor and site.</p>
+            </li>
+            <li class="reveal">
+              <span class="value-num">03</span>
+              <strong>Professionalism</strong>
+              <p>Documented, tested, accountable delivery.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section partners" id="partners">
+        <div class="wrap">
+          <header class="section-head section-head--compact">
+            <div class="reveal">
+              <p class="section-label"><span>06</span> Partners</p>
+              <h2 class="section-title">Clients &amp; OEM<br /><em>relationships.</em></h2>
+            </div>
+            <p class="section-note reveal">
+              Fifteen names across banking, telecoms, manufacturing and
+              technology — and the vendors behind the systems we deploy.
+            </p>
+          </header>
+
+          <ul class="logo-wall">
+            <li class="reveal"><img src="images/logos/cisco.png" alt="Cisco" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/huawei.png" alt="Huawei" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/corning.png" alt="Corning" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/intel.png" alt="Intel" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/ipnx.png" alt="IPNX" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/dangote.png" alt="Dangote" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/gq.png" alt="GE" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/fdc.png" alt="FDC" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/defense.png" alt="Defence Industries Corporation of Nigeria" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/systemax.png" alt="CommScope" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/swift.png" alt="Swift Networks" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/roe.png" alt="ROE" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/treten.png" alt="Treten" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/tiger.png" alt="TigerLogic" loading="lazy" /></li>
+            <li class="reveal"><img src="images/logos/xcg.png" alt="XCG" loading="lazy" /></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="wrap contact-grid">
+          <div class="contact-side">
+            <p class="section-label section-label--light reveal"><span>07</span> Contact</p>
+            <h2 class="contact-title reveal">Tell us what<br />you're <em>building.</em></h2>
+            <p class="contact-lede reveal">
+              A new campus, a branch refresh, a stubborn network — send the
+              outline and we will tell you what it takes.
+            </p>
+
+            <div class="contact-blocks reveal">
+              <div>
+                <span>Corporate office</span>
+                <p>48 Obafolabi Street,<br />Ojodu, Lagos, Nigeria</p>
+              </div>
+              <div>
+                <span>Telephone</span>
+                <p>
+                  <a href="tel:+2348138925051">+234 813 892 5051</a><br />
+                  <a href="tel:+2348178701918">+234 817 870 1918</a><br />
+                  <a href="tel:+2348064200757">+234 806 420 0757</a>
+                </p>
+              </div>
+              <div>
+                <span>Registration</span>
+                <p>RC 446269<br />TIN 0459380-001</p>
+              </div>
+            </div>
+          </div>
+
+          <form
+            class="contact-form reveal"
+            action="mailto:Odumenyah@gmail.com"
+            method="post"
+            enctype="text/plain"
+          >
+            <div class="form-head">
+              <p>Project enquiry</p>
+              <span>01 / 01</span>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="firstname">First name</label>
+                <input type="text" id="firstname" name="firstname" autocomplete="given-name" required />
+              </div>
+              <div class="field">
+                <label for="lastname">Last name</label>
+                <input type="text" id="lastname" name="lastname" autocomplete="family-name" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" autocomplete="email" required />
+            </div>
+
+            <div class="field">
+              <label for="message">What are you building?</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <button class="btn btn--solid form-submit" type="submit">
+              <span>Send message</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </button>
+            <p class="form-note">
+              This opens your email app. Prefer to talk?
+              <a href="tel:+2348138925051">Call +234 813 892 5051</a>.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-top">
+        <div class="footer-brand">
+          <span class="footer-plate">
+            <img src="images/logo.png" alt="Netsource" width="560" height="527" loading="lazy" />
+          </span>
+          <p class="footer-tagline">Fibre &amp; networking solutions<br />Lagos, Nigeria</p>
         </div>
 
-        <div class="footer-col">
-          <h3>COMPANY REGISTRATION DETAILS</h3>
-          <p>RC 446269, TIN#: 0459380-001</p>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#about">About</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#work">Track record</a>
+          <a href="#team">Team</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-contact">
+          <span>Corporate office</span>
+          <p>48 Obafolabi Street,<br />Ojodu, Lagos</p>
+          <a href="tel:+2348138925051">+234 813 892 5051</a>
         </div>
       </div>
 
-      <div class="footer-bottom">
-        <p>© 2025 Netsource International Limited. All Rights Reserved.</p>
+      <div class="wrap footer-bottom">
+        <p>© <span id="year">2026</span> Netsource International Limited. RC 446269.</p>
+        <p class="footer-credit">
+          Site by
+          <a href="https://jesseodumenyah-portfolio.netlify.app/" target="_blank" rel="noopener"
+            >Jesse Odumenyah</a
+          >
+        </p>
+        <a class="to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
       </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20261215b"></script>
   </body>
 </html>
