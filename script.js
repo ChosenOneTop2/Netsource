@@ -55,15 +55,27 @@
     .filter(Boolean);
 
   if ("IntersectionObserver" in window && navSections.length) {
+    const visibleSections = new Set();
+    const setActiveLink = () => {
+      const active = navSections.find((section) => visibleSections.has(section.id));
+      navLinks.forEach((link) => {
+        link.classList.toggle(
+          "is-active",
+          Boolean(active) && link.getAttribute("href") === `#${active.id}`,
+        );
+      });
+    };
+
     const navObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          navLinks.forEach((link) => {
-            const match = link.getAttribute("href") === `#${entry.target.id}`;
-            link.classList.toggle("is-active", match);
-          });
+          if (entry.isIntersecting) {
+            visibleSections.add(entry.target.id);
+          } else {
+            visibleSections.delete(entry.target.id);
+          }
         });
+        setActiveLink();
       },
       { rootMargin: "-42% 0px -52% 0px", threshold: 0 },
     );
