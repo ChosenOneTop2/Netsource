@@ -793,13 +793,31 @@ body.is-locked {
   margin-bottom: 48px;
 }
 
+.section-head--single {
+  grid-template-columns: 1fr;
+}
+
 /* ---- about ---- */
 
 .about {
+  position: relative;
+  overflow: hidden;
   background: var(--paper);
 }
 
+.about::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 1px 1px, var(--line) 1px, transparent 0);
+  background-size: 28px 28px;
+  -webkit-mask-image: radial-gradient(110% 80% at 82% 18%, #000 0%, transparent 64%);
+  mask-image: radial-gradient(110% 80% at 82% 18%, #000 0%, transparent 64%);
+  pointer-events: none;
+}
+
 .about-grid {
+  position: relative;
   display: grid;
   grid-template-columns: 220px 1fr;
   gap: 60px;
@@ -820,6 +838,34 @@ body.is-locked {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: rgba(91, 91, 80, 0.7);
+}
+
+.rail-diagram {
+  display: block;
+  width: 100%;
+  max-width: 168px;
+  height: auto;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  overflow: visible;
+}
+
+.rail-diagram path {
+  fill: none;
+  stroke: var(--line-strong);
+  stroke-width: 1;
+}
+
+.rail-diagram circle {
+  fill: var(--paper);
+  stroke: var(--line-strong);
+  stroke-width: 1;
+}
+
+.rail-diagram circle:first-of-type {
+  fill: var(--clay);
+  stroke: var(--clay);
 }
 
 .about-cols {
@@ -1672,6 +1718,10 @@ body.is-locked {
   .rail-note {
     margin-top: 0;
     text-align: right;
+  }
+
+  .rail-diagram {
+    display: none;
   }
 
   .about-cols {
