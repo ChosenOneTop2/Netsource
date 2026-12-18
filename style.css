@@ -125,8 +125,6 @@ ol {
   padding: 0 var(--gutter);
 }
 
-/* ---- header ---- */
-
 .site-header {
   position: sticky;
   top: 0;
@@ -291,8 +289,6 @@ ol {
   transform: translateY(-3px) rotate(-45deg);
 }
 
-/* ---- buttons ---- */
-
 .btn {
   display: inline-flex;
   align-items: center;
@@ -357,8 +353,6 @@ ol {
   gap: 12px;
   font-size: 9px;
 }
-
-/* ---- drawer ---- */
 
 .nav-drawer {
   position: fixed;
@@ -436,8 +430,6 @@ ol {
 body.is-locked {
   overflow: hidden;
 }
-
-/* ---- hero ---- */
 
 .hero {
   position: relative;
@@ -660,8 +652,6 @@ body.is-locked {
   color: rgba(246, 241, 232, 0.5);
 }
 
-/* ---- ticker ---- */
-
 .ticker {
   overflow: hidden;
   padding: 15px 0;
@@ -705,8 +695,6 @@ body.is-locked {
     transform: translateX(-50%);
   }
 }
-
-/* ---- shared section bits ---- */
 
 .section {
   padding: clamp(78px, 9vw, 130px) 0;
@@ -796,8 +784,6 @@ body.is-locked {
 .section-head--single {
   grid-template-columns: 1fr;
 }
-
-/* ---- about ---- */
 
 .about {
   position: relative;
@@ -936,8 +922,6 @@ body.is-locked {
   transform: translateY(-50%) rotate(45deg);
 }
 
-/* ---- solutions ---- */
-
 .solutions {
   padding-top: 0;
   background: var(--paper);
@@ -1003,8 +987,6 @@ body.is-locked {
   color: rgba(91, 91, 80, 0.78);
   text-align: right;
 }
-
-/* ---- work ---- */
 
 .work {
   background: var(--forest-deep);
@@ -1169,8 +1151,6 @@ body.is-locked {
   white-space: nowrap;
 }
 
-/* ---- team ---- */
-
 .team {
   background: var(--paper);
 }
@@ -1247,8 +1227,6 @@ body.is-locked {
   color: var(--ink-soft);
 }
 
-/* ---- mission ---- */
-
 .mission {
   background: var(--paper-deep);
   border-top: 1px solid var(--line);
@@ -1323,8 +1301,6 @@ body.is-locked {
   color: var(--ink-soft);
 }
 
-/* ---- partners ---- */
-
 .partners {
   background: var(--paper);
 }
@@ -1364,8 +1340,6 @@ body.is-locked {
 .logo-wall li:hover img {
   opacity: 1;
 }
-
-/* ---- contact ---- */
 
 .contact {
   background: var(--forest);
@@ -1533,8 +1507,6 @@ body.is-locked {
   border-bottom: 1px solid rgba(184, 85, 47, 0.35);
 }
 
-/* ---- footer ---- */
-
 .site-footer {
   padding: 64px 0 24px;
   background: var(--forest-deep);
@@ -1651,8 +1623,6 @@ body.is-locked {
   gap: 7px;
 }
 
-/* ---- reveal ---- */
-
 .js .reveal {
   opacity: 0;
   transform: translateY(18px);
@@ -1663,8 +1633,6 @@ body.is-locked {
   opacity: 1;
   transform: none;
 }
-
-/* ---- responsive ---- */
 
 @media (max-width: 1120px) {
   :root {
